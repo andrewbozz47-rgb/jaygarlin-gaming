@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="OneState Game — gameplay, highlights and community. Follow the journey.">
+  <title>OneState Game | Gaming</title>
+  <style>
+    :root { --bg:#09090d; --panel:#14141c; --red:#ff3158; --muted:#a8a8b5; --white:#f7f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--white); background:radial-gradient(ellipse at 80% 0%, #35101d 0, transparent 38%), var(--bg); font-family:Arial,Helvetica,sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1080px, 92%); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:24px 0; }
+    .brand { font-weight:900; letter-spacing:1px; font-size:1.15rem; }
+    .brand span { color:var(--red); }
+    .nav { color:var(--muted); font-size:.92rem; }
+    .hero { min-height:70vh; display:grid; align-content:center; padding:65px 0 80px; }
+    .eyebrow { color:var(--red); text-transform:uppercase; letter-spacing:3px; font-weight:800; font-size:.78rem; }
+    h1 { font-size:clamp(3rem, 9vw, 6.8rem); line-height:.94; margin:18px 0; letter-spacing:-4px; }
+    h1 span { color:var(--red); }
+    .lead { max-width:620px; color:#c7c7d1; font-size:clamp(1rem,2.2vw,1.2rem); line-height:1.7; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:28px; }
+    .btn { display:inline-block; padding:15px 22px; border-radius:12px; font-weight:800; }
+    .primary { background:var(--red); color:white; box-shadow:0 10px 30px #ff315833; }
+    .secondary { border:1px solid #454550; background:#171720; }
+    section { padding:35px 0 70px; }
+    h2 { font-size:2rem; margin:0 0 14px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:25px; }
+    .card { background:linear-gradient(145deg,#191923,#101016); border:1px solid #292934; padding:23px; border-radius:18px; min-height:150px; }
+    .icon { font-size:1.8rem; }
+    .card h3 { margin:14px 0 8px; }
+    .card p, .muted { color:var(--muted); line-height:1.6; margin:0; }
+    .contact { background:linear-gradient(120deg,#27101a,#17131d); border:1px solid #49202d; padding:28px; border-radius:20px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer { border-top:1px solid #272731; padding:24px 0 35px; color:var(--muted); font-size:.88rem; }
+    @media(max-width:700px){ .grid{grid-template-columns:1fr;} h1{letter-spacing:-2px;} .hero{min-height:62vh;} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">ONE<span>STATE</span> GAME</a>
+      <div class="nav">GAMING • HIGHLIGHTS • COMMUNITY</div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="eyebrow">Welcome to my gaming world</div>
+        <h1>PLAY BOLD.<br><span>LEVEL UP.</span></h1>
+        <p class="lead">Welcome to OneState Game — a place for gameplay, exciting moments and good gaming vibes. Follow the journey and be part of the community.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://www.tiktok.com/@jaygarlin8" target="_blank" rel="noopener">Follow @jaygarlin8 on TikTok ↗</a>
+          <a class="btn secondary" href="https://wa.me/2347088021321" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <section>
+        <h2>Inside the game</h2>
+        <p class="muted">The latest plays, memorable moments and community updates.</p>
+        <div class="grid">
+          <article class="card"><div class="icon">🎮</div><h3>Gameplay</h3><p>Watch the action and follow my OneState gaming journey.</p></article>
+          <article class="card"><div class="icon">⚡</div><h3>Highlights</h3><p>Big moments, fun clips and favourite in-game experiences.</p></article>
+          <article class="card"><div class="icon">🤝</div><h3>Community</h3><p>Connect, share the vibes and be part of the gaming crew.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="contact">
+          <div><div class="eyebrow">Let's connect</div><h2 style="margin:8px 0">Join the community.</h2><p class="muted">For gaming chats and enquiries, reach me on WhatsApp.</p></div>
+          <a class="btn primary" href="https://wa.me/2347088021321" target="_blank" rel="noopener">WhatsApp: 07088021321</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>© <span id="year">2026</span> OneState Game. Made for the love of gaming.</footer>
+  </div>
+</body>
+</html>
